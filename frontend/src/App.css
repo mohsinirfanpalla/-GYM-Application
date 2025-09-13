@@ -1,0 +1,331 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700&display=swap");
+
+/* ---------- RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  position: absolute;
+  top: 45px;
+  left: 7rem;
+  z-index: 10;
+  font-size: 1.6rem;
+  border: 2px solid whitesmoke;
+  padding: 8px 12px;
+}
+header p {
+  font-family: "Exo 2", sans-serif;
+  letter-spacing: 1px;
+  word-spacing: 5px;
+  color: whitesmoke;
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+  min-height: 100vh;
+  position: relative;
+  background: url(/img3.jpg) rgba(0, 0, 0, 0.75) no-repeat center/cover;
+  background-blend-mode: darken;
+  display: flex;
+  align-items: center;
+  padding: 150px 2rem 70px;
+}
+.hero .content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.hero .content .title {
+  color: whitesmoke;
+  font-size: 4rem;
+}
+.hero .content .sub-title p {
+  font-weight: 400;
+  color: whitesmoke;
+  font-size: 1.8rem;
+  line-height: 1.4;
+}
+.hero .content .sub-title p:last-child {
+  color: #0095ff;
+}
+.hero .content .buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.hero .content .buttons button {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  color: #0095ff;
+  border: 1px solid #0095ff;
+  background: transparent;
+  transition: 0.3s;
+}
+.hero .content .buttons button:hover {
+  background: #0095ff;
+  color: whitesmoke;
+  cursor: pointer;
+}
+
+/* ---------- WORKOUT SESSION ---------- */
+.workout_session {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+.workout_session .wrapper {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.workout_session .wrapper h1 {
+  font-size: 2rem;
+  color: #111;
+}
+.workout_session .wrapper p {
+  font-size: 1.2rem;
+  color: gray;
+}
+.workout_session .wrapper .bootcamps {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.workout_session .wrapper .bootcamps div {
+  border: 1px solid gray;
+  border-radius: 6px;
+  padding: 20px;
+  transition: 0.3s;
+}
+.workout_session .wrapper .bootcamps div:hover {
+  background: #111;
+}
+.workout_session .wrapper .bootcamps div:hover h4 {
+  color: #0095ff;
+}
+.workout_session .wrapper .bootcamps div:hover p {
+  color: whitesmoke;
+}
+
+/* ---------- GALLERY ---------- */
+.gallery {
+  background: #111;
+  padding: 80px 20px;
+  text-align: center;
+}
+.gallery h1 {
+  color: #0095ff;
+  font-size: 2rem;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+.gallery .images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.gallery .images div {
+  overflow: hidden;
+  border-radius: 8px;
+}
+.gallery .images img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+.gallery .images img:hover {
+  transform: scale(1.05);
+}
+
+/* ---------- PRICING ---------- */
+.pricing {
+  padding: 80px 20px;
+  text-align: center;
+}
+.pricing h1 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+.pricing .wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.pricing .card {
+  position: relative;
+  box-shadow: 1px 3px 12px rgba(0, 0, 0, 0.5);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.pricing .card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+.pricing .card .title {
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+}
+.pricing .card .title h1 {
+  font-size: 2rem;
+  color: #0095ff;
+}
+.pricing .card .description {
+  background: #f9f9f9;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.pricing .card .description p {
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.pricing .card .description a {
+  background: #0095ff;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.pricing .card .description a:hover {
+  background: #0267af;
+}
+
+/* ---------- BMI SECTION ---------- */
+.bmi {
+  padding: 80px 20px;
+  background: linear-gradient(45deg, #0a2b42, #60698b);
+  text-align: center;
+  color: whitesmoke;
+}
+.bmi h1 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+}
+.bmi .container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.bmi .wrapper {
+  flex: 1 1 300px;
+}
+.bmi form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.bmi form div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+.bmi form input,
+.bmi form select {
+  padding: 8px;
+  font-size: 1rem;
+  border: none;
+  border-bottom: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+}
+.bmi form option {
+  color: #111;
+}
+.bmi form button {
+  background: #fff;
+  color: #0095ff;
+  border: none;
+  padding: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.bmi form button:hover {
+  background: #e0e0e0;
+}
+
+/* ---------- CONTACT ---------- */
+.contact {
+  min-height: 600px;
+  background: url(/contact.jpg) rgba(0, 0, 0, 0.75) no-repeat center/cover;
+  background-blend-mode: darken;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+.contact form {
+  background: whitesmoke;
+  max-width: 600px;
+  width: 100%;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.contact form div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.contact form div input {
+  padding: 8px;
+  border: none;
+  border-bottom: 1px solid gray;
+  background: transparent;
+}
+.contact form div input:focus {
+  outline: none;
+}
+.contact form button {
+  border: none;
+  background: #0095ff;
+  color: #fff;
+  padding: 12px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+.contact form button:hover {
+  background: #0267af;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  padding: 20px;
+  background: #111;
+  text-align: center;
+  font-size: 1rem;
+  color: #0095ff;
+}
+footer p {
+  font-weight: 500;
+}
